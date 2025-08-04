@@ -1,0 +1,15 @@
+extends layout.pug 
+block content
+    div
+        if tweets   
+        
+            div(class="tweet-container")
+            br
+            
+            h1(class="h1-text")
+                | TWEETS 
+                img(src="/img/icon.png", alt="Logo", class="logo-icon")
+            
+            each tweet in tweets 
+                div(class="tweet-item") 
+                    p= tweet.content 

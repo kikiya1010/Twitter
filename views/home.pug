@@ -1,0 +1,11 @@
+extends layout.pug
+
+block content
+  h1(class="h1 mb-3 font-weight-normal") Twitter, Inc
+  div
+    if user
+      h2(class="h1 mb-3 font-weight-normal") Bienvenue  
+        span= user.username  
+        <br>
+        
+         a(href="/tweet" class="btn btn-primary") Tweet 

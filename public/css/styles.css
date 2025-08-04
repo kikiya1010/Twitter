@@ -1,0 +1,35 @@
+.form-center {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 330px;
+}
+
+.container {
+  margin-top: 70px;
+}
+
+.tweet-container {
+  padding: 12px;
+}
+
+.tweet-item {
+  font-size: 120%;
+  margin-bottom: 20px;
+  font-weight: 400;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.h1-text {
+  color: #50abf1;
+  font-weight: bolder;
+  text-align: center;
+  margin-bottom: 60px;
+  margin-top: -80px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.logo-icon {
+  width: 55px;
+  margin-bottom: 10px;
+  align-items: baseline;
+}

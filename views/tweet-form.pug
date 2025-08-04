@@ -1,0 +1,12 @@
+extends layout.pug 
+
+block content 
+    div 
+        form(action="/tweets/create", method="post")
+            div     
+                div 
+                    label(for="message") Votre Tweet
+                div 
+                    textarea(name="content", cols="60", rows="7", placeholder="À quoi vous pensez ?")
+            div 
+                input(type="submit", value="Tweet")
